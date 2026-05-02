@@ -1,0 +1,29 @@
+# Reference PDFs (not tracked — too large / copyright)
+*.pdf
+
+# Packaging artifacts
+*.zip
+*.tar.gz
+zip_contents/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Generated outputs
+profile_report.json
+eda_report.html
+visualizations/
+analysis_notebook.ipynb
+/tmp/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
